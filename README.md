@@ -1,4 +1,4 @@
-<img src="https://github.com/Shreongit/shreongit/blob/main/3.png" alt="Hello world">
+<img src="https://github.com/Shreongit/shreongit/blob/main/banner.png" alt="Hello world">
 
 ## About me 😊
 
